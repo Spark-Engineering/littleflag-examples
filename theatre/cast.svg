@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-labelledby="title">
+  <title id="title">The Last Light · a souvenir from Juniper Theatre</title>
+  <rect width="600" height="850" fill="#102832"/>
+  <rect x="13" y="13" width="574" height="824" fill="none" stroke="#ffca81" stroke-width="2"/>
+  <path d="M43 510V303a257 257 0 0 1 514 0v207Z" fill="#20515a"/>
+  <circle cx="300" cy="311" r="162" fill="#ed8057"/>
+  <path fill="#ffca81" d="M291 219 43 160v62l248 7zm18 0 248-59v62l-248 7z"/>
+  <path fill="#102832" d="M43 360l115 19 43-12 30 4 34-21 14-110h42l14 110 85 28 76-17 61 24v134H43zm229-130h56v10h-56zm8-12 20-18 20 18z"/>
+  <path fill="#fff2d7" d="M159 124l3 11 10 3-10 3-3 11-3-11-10-3 10-3zm248 27 3 10 8 2-8 2-3 10-3-10-8-2 8-2zm-43-61 2 7 8 2-8 2-2 7-2-7-8-2 8-2z"/>
+  <path stroke="#ffca81" stroke-width="4" d="M288 218v12m12-12v12m12-12v12m-19 33v13m14 17v13M94 399h91m74 17h77m58-15h106"/>
+  <g text-anchor="middle" fill="#fff2d7" font-family="Georgia,serif">
+    <text x="300" y="505" font-size="79" letter-spacing="-3">The Last Light</text>
+    <g font-family="sans-serif" fill="#ffca81" font-size="17" letter-spacing="4">
+      <text x="300" y="558">TONIGHT’S CAST</text>
+      <text x="300" y="787">JUNIPER THEATRE · 7:30 PM</text>
+    </g>
+    <g font-size="30">
+      <text x="300" y="615">Mara as the Keeper</text>
+      <text x="300" y="660">Sol as the Sailor</text>
+      <text x="300" y="705">Kit as the Child</text>
+    </g>
+    <path stroke="#ffca81" d="M170 747h260"/>
+  </g>
+</svg>
