@@ -33,7 +33,10 @@ async function showCard(path, headers) {
     save.href = url;
     save.focus();
   } catch {
-    offerStaff("We couldn’t retrieve the card. Ask staff for a copy.");
+    if (stopped && path !== "/sample/staff") return;
+    offerStaff(path === "/claim"
+      ? "We couldn’t confirm the area. Ask staff for a copy."
+      : "We couldn’t retrieve the card. Ask staff for a copy.");
   }
 }
 
@@ -83,6 +86,6 @@ start.onclick = async () => {
       onFallback: () => offerStaff("The check couldn’t open. Ask staff for a copy."),
     });
   } catch {
-    offerStaff("The check is unavailable. Ask staff for a copy.");
+    if (!stopped) offerStaff("The check is unavailable. Ask staff for a copy.");
   }
 };

@@ -1,4 +1,4 @@
-# A cast card after the show
+# A cast card after admission
 
 Try a fictional performance of *The Last Light*. The theatre has already admitted the guest. A shared link opens the landing page. The guest can choose an area check or ask an usher for the same [cast card](cast.svg). Nothing here reads tickets, identifies guests, changes admission or proves anyone attended.
 
