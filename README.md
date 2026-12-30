@@ -17,6 +17,10 @@ node --test trial.test.mjs
 
 [Circle converter](./radar-circle.mjs) reads a single [Radar API geofence](https://docs.radar.com/api/geofences) with a GeoJSON centre. It prints the proposed Little Flag fence to your terminal. Use the synthetic fixture first. For your own trial, keep the file outside the repository. The script copies geometry only. Keep IDs, tags and business rules in your system. Polygons and isochrones need a separate design.
 
+## Try a theatre keepsake
+
+Run `node theatre/server.mjs` and open [the local demo](http://127.0.0.1:4173/). Try a simulated area check or ask staff for a cast card after admission. The [walkthrough](theatre/README.md) also covers an optional signed check with a test project.
+
 ## Create a test project and fence
 
 Run these commands in a fresh clone in a private terminal. Keep the generated keys, claim link and check link private. Use the CLI option with your own coordinates for a check at your location.

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-mode="{{mode}}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Last Light · Juniper Theatre</title>
+<style>
+  * { box-sizing:border-box }
+  [hidden], [data-mode=test] .offline, [data-mode=offline] .test { display:none!important }
+  body { margin:0; background:#102832; color:#ffefd2; font:16px/1.5 system-ui,sans-serif; text-align:center }
+  main { width:min(100% - 32px,460px); margin:clamp(16px,5vh,60px) auto 24px }
+  header, small { font:bold 11px/1.5 system-ui; letter-spacing:.19em; text-transform:uppercase }
+  header { color:#f8bd85; margin-bottom:19px }
+  article { border-radius:160px 160px 8px 8px; overflow:hidden; background:#fff2d7; color:#112e36 }
+  svg,img { width:100%; display:block }
+  section { padding:22px clamp(16px,5vw,32px) 27px }
+  h1 { font:normal clamp(38px,9.7vw,54px)/1.08 Georgia,serif; letter-spacing:-.045em; margin:6px 0 14px }
+  p { margin:0 auto 16px; max-width:35ch }
+  button,a[download],select { font:inherit; color:inherit; border:1px solid currentColor; border-radius:6px; cursor:pointer; padding:12px; width:100% }
+  button,a[download] { display:block; text-decoration:none; background:none; font-weight:650; margin-top:10px }
+  #start { color:#fff2d7; background:#123c43; border-color:#123c43 }
+  a[download] { background:#ffca81; color:#102832 }
+  button:hover,a[download]:hover { box-shadow:0 0 0 2px #d97046 }
+  :focus-visible { outline:3px solid #e16c40; outline-offset:3px }
+  button:disabled { opacity:.6; cursor:progress }
+  #status:not(:empty) { padding:12px; margin:12px 0; background:#f6dfbc; border-radius:6px }
+  footer { font-size:14px; color:#c8d6d2; padding:18px 8px }
+  select { margin:6px 0; padding:8px; background:#102832; width:auto }
+  .test { font-size:14px }
+  a { color:inherit }
+</style>
+<main>
+  <header>✦ &nbsp; Juniper Theatre &nbsp; ✦</header>
+  <article id="offer">
+    <svg viewBox="0 0 460 174" aria-hidden="true">
+      <rect width="460" height="174" fill="#20515a"/>
+      <circle cx="230" cy="139" r="103" fill="#ed8057"/>
+      <path fill="#ffca81" d="M225 82L18 31V80l207 8zm10 0l207-51v49L235 88z"/>
+      <path fill="#102832" d="M0 127l90 12 65-5 34 6 21-10 8-36h24l8 36 42 12 73-8 95 15v25H0zm214-39h32v6h-32zm5-6 11-11 11 11z"/>
+      <path stroke="#fff2d7" stroke-width="2" d="M223 82v6m14-6v6m-10 19v5m5 6v5M87 151h76m104 5h89m-168 7h61M130 51v14m-6-7h12m188-24v11m-5-5h10"/>
+    </svg>
+    <section>
+      <small>Tonight’s cast · 7:30 pm</small>
+      <h1>The Last Light</h1>
+      <p>Take home an illustrated cast card from tonight’s performance.</p>
+      <p class="offline">Try a simulated area check or ask staff for the same card. No location is requested.</p>
+      <p class="test">If you choose to share your location once, Little Flag stores the reading and clears coordinates after 30 days. No device ID. <a href="https://littleflag.app/privacy" target="_blank" rel="noreferrer">Privacy notice</a></p>
+      <noscript>Ask an usher for the same card without a location check.</noscript>
+      <button id="start"><span class="offline">Simulate area check</span><span class="test">Open one-time area check</span></button>
+      <div id="widget"></div>
+      <div id="status" role="status"></div>
+      <button id="staff">Ask staff · no location needed</button>
+      <button id="handoff" class="offline" hidden>Simulate staff handoff</button>
+    </section>
+  </article>
+  <div id="gift" hidden>
+    <img alt="The Last Light. Juniper Theatre, 7:30 pm. Mara as the keeper, Sol as the sailor and Kit as the child. A lighthouse beams across a coral sun.">
+    <a download="the-last-light.svg">Save cast card</a>
+  </div>
+  <footer>
+    <div class="offline">Offline demo · Fictional performance<br>
+      <label id="scenario">Sample result &nbsp;
+        <select id="sample">
+          <option value="inside">Inside</option><option value="outside">Outside</option>
+          <option value="inconclusive">Inconclusive</option><option value="denied">Permission denied</option>
+          <option value="unavailable">Service unavailable</option>
+        </select>
+      </label>
+    </div>
+    <div class="test">Little Flag test mode · Fictional performance</div>
+    <p>For after admission only. A phone’s reported area cannot prove attendance or ticket ownership.</p>
+    <a href="/">Restart demo</a>
+  </footer>
+</main>
+<script type="module" src="/page.js"></script>
+</html>
