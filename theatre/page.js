@@ -16,6 +16,15 @@ function offerStaff(message) {
 
 async function post(path, headers) {
   const response = await fetch(path, { method: "POST", headers, signal: AbortSignal.timeout(12000) });
+  if (response.status === 410) {
+    if (!stopped || path === "/sample/staff") {
+      stopped = true;
+      start.hidden = staff.hidden = byId("handoff").hidden = true;
+      status.textContent = "This demo has ended. Restart the server for another two hours. Staff can still share the saved card.";
+      status.focus();
+    }
+    return null;
+  }
   if (!response.ok) throw new Error("Check unavailable");
   return response;
 }
@@ -23,6 +32,7 @@ async function post(path, headers) {
 async function showCard(path, headers) {
   try {
     const response = await post(path, headers);
+    if (!response) return;
     const url = URL.createObjectURL(await response.blob());
     if (stopped && path !== "/sample/staff") return URL.revokeObjectURL(url);
     byId("offer").hidden = true;
@@ -67,7 +77,9 @@ start.onclick = async () => {
   try {
     const { mountCheck } = await import("/widget.js");
     if (stopped) return;
-    const { token, reference } = await (await post("/start")).json();
+    const response = await post("/start");
+    if (!response || stopped) return;
+    const { token, reference } = await response.json();
     if (stopped) return;
     start.hidden = true;
     status.textContent = "";
@@ -82,7 +94,7 @@ start.onclick = async () => {
       session: token, device: false,
       onCheck: finish,
       onFinished: finish,
-      onError: () => offerStaff("No reading received. Ask staff for a copy."),
+      onError: () => offerStaff("The check didn’t finish. Ask staff for a copy."),
       onFallback: () => offerStaff("The check couldn’t open. Ask staff for a copy."),
     });
   } catch {

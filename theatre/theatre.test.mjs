@@ -80,6 +80,14 @@ for (const scenario of ["outside", "inconclusive", "unsigned", "missing", "outag
   });
 }
 
+test("the offline handoff and simulated check both close with the show", async t => {
+  let clock = 0;
+  const { post } = await open(t, { now: () => clock });
+  clock = 120 * 60_000;
+  assert.equal((await post("/sample/staff")).status, 410);
+  assert.equal((await post("/sample/inside")).status, 410);
+});
+
 test("the performance window also applies while verification is in flight", async t => {
   let clock = 0;
   const client = fixture();

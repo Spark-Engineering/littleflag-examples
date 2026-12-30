@@ -19,7 +19,7 @@ node --test trial.test.mjs
 
 ## Try a theatre keepsake
 
-Run `node theatre/server.mjs` and open [the local demo](http://127.0.0.1:4173/). Try a simulated area check or ask staff for a cast card after admission. The [walkthrough](theatre/README.md) also covers an optional signed check with a test project.
+Run `node theatre/server.mjs` and open [the local demo](http://127.0.0.1:41739/). Try a simulated area check or ask staff for a cast card after admission. The [walkthrough](theatre/README.md) also covers an optional signed check with a test project.
 
 ## Create a test project and fence
 

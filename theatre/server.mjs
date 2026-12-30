@@ -80,7 +80,7 @@ if (import.meta.main) {
     throw new Error("Run node theatre/server.mjs [--test fen_…]");
   }
   const options = flag ? { client: (await import("../client.mjs")).client, fence } : {};
-  theatre(options).listen(4173, "127.0.0.1", () => {
-    console.log(`Theatre demo (${flag ? "Little Flag test" : "offline"}) at http://127.0.0.1:4173/`);
+  theatre(options).listen(41739, "127.0.0.1", () => {
+    console.log(`Theatre demo (${flag ? "Little Flag test" : "offline"}) at http://127.0.0.1:41739/`);
   });
 }

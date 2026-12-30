@@ -4,7 +4,7 @@ Try a fictional performance of *The Last Light*. The theatre has already admitte
 
 ## Show it offline
 
-From the repository root with Node 24.7 or newer, run `node theatre/server.mjs`. Open [the local demo](http://127.0.0.1:4173/) on the same computer. No setup, permissions or network service are needed.
+From the repository root with Node 24.7 or newer, run `node theatre/server.mjs`. Open [the local demo](http://127.0.0.1:41739/) on the same computer. No setup, permissions or network service are needed.
 
 1. Press **Simulate area check**, then **Save cast card**.
 2. Restart and choose **Inconclusive** under **Sample result**. Try the check again. Outside, permission denied and service unavailable are also available.
